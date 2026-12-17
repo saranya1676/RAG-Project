@@ -1,0 +1,7 @@
+#Virtual Environment
+myenv/
+.myenv/
+#secret api keys(never push to github)
+.env
+_pycache_/
+*.pyc
